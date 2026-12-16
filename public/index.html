@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101828"><title>NovaCart — Shop better</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="announcement">A little something for your everyday <span>✦</span> Free shipping on orders above ₹1,999</div>
+  <header class="header">
+    <a class="brand" href="#" onclick="go('shop');return false"><span class="brand-mark">N</span> nova<span>cart.</span></a>
+    <nav><a href="#" class="nav-link active" data-page="shop">Shop</a><a href="#" class="nav-link" data-page="orders">My orders</a><a href="#" class="nav-link admin-only hidden" data-page="admin">Admin</a></nav>
+    <div class="header-actions"><button class="icon-btn" id="accountBtn" title="Account">♙</button><button class="cart-btn" onclick="go('cart')">Bag <span id="cartCount">0</span></button><button class="mobile-menu" onclick="document.body.classList.toggle('menu-open')">☰</button></div>
+  </header>
+  <main id="app"><div class="loading">Loading NovaCart…</div></main>
+  <footer><div class="footer-brand">nova<span>cart.</span></div><p>Thoughtful finds for everyday living.</p><small>© 2026 NovaCart. Built as a full-stack learning project.</small></footer>
+  <div id="toast" class="toast"></div>
+  <div id="modalRoot"></div>
+  <script src="/app.js"></script>
+</body></html>
